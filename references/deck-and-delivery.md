@@ -1,15 +1,15 @@
 # Editable deck and delivery
 
-A pitch deck is a sales story, not a manual. Use the approved master order and actual screens from the same demo. Suggested 12–16 slides when appropriate: cover/promise, problem/opportunity, benefits by profile, feature proof (screens + clips), optional management/affected-profile views, and closing next step. A shorter brief takes precedence. Use consistent approved colors, logo, editable text and layout masters. No generated avatar or fictitious product screenshot. If showing AI-generated estimates or decisions, appropriate caveat must remain visible; never cover it with captions.
+A presentation reflects the selected modality (see [modalities.md](modalities.md)). Use the approved master order and actual screens from the same demo. Commercial: concise value, proof, differentiator and explicit audience-facing CTA. Corporate: decision context, evidence, impact/risks and a specific request. Training: learning outcomes, prerequisites, task demonstration, error/recovery and practice. A shorter brief takes precedence. No universal closing slide or invented roadmap.
 
-Prefer native editable charts only if underlying values have an approved source; otherwise use actual permitted screenshots with synthetic-data labels. Fonts must be embeddable/licensed or use a compatible substitute. Render gradients and SVG accents as compatible PNG only where necessary, keep headings/layout editable. At normal slide view, inspect all slides for clipping, contrast, readability, overcrowding, inconsistent alignment and spelling. Inspect representative frames and verify slide videos actually play or resolve accessible relative links. Avoid bloated deck: embed appropriate clips; otherwise link sibling video files and document relative layout. Full pitch is for download and review, not a duplicate of every embedded block. Use speaker notes/markdown aligned with the approved cue text. For silent delivery, label narration “deferred”; no recorded audio or service upload.
+Use consistent approved colors, logo, editable text and layout masters. No generated avatar or fictitious screenshot. Keep required AI caveats visible. Prefer native editable charts only with approved underlying values; otherwise use permitted real screenshots labeled synthetic. Fonts must be licensed/embeddable or use compatible substitutes. Inspect all slides at normal view for clipping, contrast, readability, alignment and spelling. Verify slide videos play or resolve accessible relative links. Embed suitable clips or link sibling files; avoid duplicating the full master. Speaker notes align with approved cues and CTA. Clearly label narration as deferred, silent or narrated.
 
-Sample project output (adapt paths to the actual repository):
+Example (adapt to the repository):
 ```text
-dist/presentation/v1/
-  README.md                 # status/decisions/approval records/limits
-  <slug>_presentation.pptx   # editable deck
-  <slug>_presentation.md     # speaker notes by slide
+dist/presentation/
+  README.md
+  <slug>_presentation.pptx
+  <slug>_presentation.md
   videos/video_<block>.mp4
   videos/video_pitch_completo.mp4
   legendas/video_<block>.srt
@@ -17,4 +17,4 @@ dist/presentation/v1/
   pitch_offsets.json
 ```
 
-Use a separate local staging directory for raw recordings and generation scripts. Keep private auth state/temporary media outside tracked deliverables (or properly ignored); review exact intended files before commit, if requested. Do not upload or share assets with a service beyond scope. Before handoff, confirm files open, lengths and links, record approved sources/roles and limitations; provide only approved destination. Never mark a gated stage done merely because artifacts were drafted.
+If dubbed, preserve the silent version and add separately named narrated MP4, recalibrated SRT and timing/voice manifest. Use a local ignored staging folder for intermediate recordings, model weights and cache; do not track credentials or personal reference voices without authorization. Verify lengths and links; record sources, approvals and limitations. Provide only the authorized destination.

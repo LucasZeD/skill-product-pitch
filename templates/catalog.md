@@ -1,6 +1,8 @@
-# Map of capability, gain and visual proof
+# Map of capability, gain or learning outcome and visual proof
 
-| Audience role | Affected/evaluated? | Can do with product | Concrete benefit | Evidence/doc/screenshot | Feature slug |
+Modality: ____ / Audience: ____ / Approved CTA and destination: ____
+
+| Audience role | Affected/evaluated? | Can do with product | Benefit / learning outcome | Evidence/doc/screenshot | Feature slug |
 |---|---|---|---|---|---|
 | | | | | | |
 
@@ -8,7 +10,7 @@
 |---|---|---|---|---|
 | | | | | |
 
-| Order | Block slug | Role | Proof/scene | Benefit line | Estimated duration | Approval |
+| Order | Block slug | Role | Proof/scene | Benefit / practice outcome | Estimated duration | Approval |
 |---|---|---|---|---|---|---|
 | 00 | 00_intro | | | | | draft |
 | 01 | | | | | | draft |

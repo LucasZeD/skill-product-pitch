@@ -17,27 +17,36 @@ demo:
   data: synthetic
   account_setup_outside_recording: true
 pitch:
-  purpose: product_sales
-  target_minutes: 5
-  min_minutes: 3
-  max_minutes: 7
+  # Required: ask before storyboard; commercial | corporate | training
+  modality: null
+  audience: ""
+  channel: ""
+  cta:
+    action: ""
+    destination: ""
+    approved: false
+  target_minutes: null
+  min_minutes: null
+  max_minutes: null
   canvas: 1280x720
   fps: 30
   fade_ms: 300
   hold_max_ms: 1000
-  format: silent_mp4_external_srt
-  narration_service: deferred
+  narration:
+    # Required: ask; silent | local | external | deferred
+    mode: null
+    language: ""
+    voice: ""
+    tone: ""
+    caption_style: null # external_srt | burned_and_srt
+    pilot_approved: false
 profiles: []
-# Each profile: role, evaluated_by_system, capability, qualitative_gain, proof
 features: []
-# Each feature: slug, title, profile, actual_capability, proof_source, gain,
-# KPI with approved source + denominator or omit, and duration_ms.
 agents: []
-# If present: type (remote_ai/local_ai/rule/manual), what, where/when, source.
 approved_charts: []
 validators:
   owner_role: ""
-  business_area_role: ""
+  applicable_area_role: ""
 constraints:
   no_login_or_personal_data: true
   no_unapproved_claims: true
