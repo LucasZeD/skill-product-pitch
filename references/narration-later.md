@@ -1,0 +1,9 @@
+# Optional narration and HeyGen — separately authorized
+
+This stage is deferred unless the user explicitly orders it. Silent video + external SRT + editable PPTX require no HeyGen usage or billing. If/when requested, verify current official provider documentation, commercial rights, voice license/consent, handling of footage/data, existing credits and available integrations. No cloning a person's voice without authorization; no avatar unless specifically requested. Use approved footage only, and ask before upload/external sharing when not already authorized. Show proposed scenes, voice, credit cost and intended destination before any paid render.
+
+From approved SRT and offsets: partition to one speech cue/scene when useful, merge adjacent cues if service scene cap requires; meaningful long hold may be a silent scene, never speak “[hold]”. Trim start/end fades from scenes to avoid frozen black frame. Measure chosen voice duration in a short authorized pilot, then adjust timing if narration is longer/shorter; avoid unnatural speed, freezing and cropped proof. Reconcile new subtitles with measured scene boundaries.
+
+Pilot a single short block, inspect speech, motion sync, caption position and editability, then obtain separate approval before full render. Verify rather than assume current API/editor behavior, current cost or whether clips are editable after rendering. Never poll by recreating render requests; use status lookup and bounded retries. Stop on account/access/credit errors; explain blocker. Do not publish to social platforms or send links to business area unless requested.
+
+Keep silent master and original SRT. If authorized, deliver separately titled narrated MP4 and recalibrated SRT, plus narrated clips for PPTX if appropriate. Captions must not obscure UI or disclaimers; editorial decision on burn-in is separate from silent video. Record actual voice/license, costs and approved destination without credentials.

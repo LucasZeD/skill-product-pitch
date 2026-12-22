@@ -1,0 +1,87 @@
+{
+  "settings": {
+    "fade_ms": 300,
+    "hold_max_ms": 1000,
+    "min_total_ms": 10000,
+    "max_total_ms": 30000,
+    "resolution": [
+      1280,
+      720
+    ],
+    "fps": 30
+  },
+  "blocks": [
+    {
+      "slug": "00_intro",
+      "cues": [
+        {
+          "type": "speech",
+          "text": "O produto foi criado para simplificar uma tarefa.",
+          "duration_ms": 3500,
+          "visual": "Título e exemplo real do problema",
+          "actions": [
+            {
+              "start_ms": 300,
+              "end_ms": 900,
+              "description": "Revelar título"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "01_feature",
+      "cues": [
+        {
+          "type": "speech",
+          "text": "A pessoa confere as informações em uma tela.",
+          "duration_ms": 3000,
+          "visual": "Tela real de demonstração com dados sintéticos",
+          "actions": [
+            {
+              "start_ms": 400,
+              "end_ms": 1300,
+              "description": "Destacar a área relevante"
+            }
+          ]
+        },
+        {
+          "type": "hold",
+          "duration_ms": 800,
+          "reason": "Número legível para leitura"
+        },
+        {
+          "type": "speech",
+          "text": "Assim, consegue decidir com mais contexto.",
+          "duration_ms": 2900,
+          "visual": "Evidência e benefício",
+          "actions": [
+            {
+              "start_ms": 200,
+              "end_ms": 900,
+              "description": "Revelar benefício"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "99_final",
+      "cues": [
+        {
+          "type": "speech",
+          "text": "O próximo passo é conhecer a demonstração.",
+          "duration_ms": 3000,
+          "visual": "Benefícios aprovados e convite para demo",
+          "actions": [
+            {
+              "start_ms": 300,
+              "end_ms": 1000,
+              "description": "Revelar próximo passo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
