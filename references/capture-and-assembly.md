@@ -34,3 +34,14 @@ Master: order strictly from owner-approved map, normalize all streams, concatena
 - Audit script/SRT/notes and frame samples for recognizable personal information (document, phone, name, email, account, URL), credentials, login/recovery, notifications. Use regex plus visual review; regex cannot guarantee absence of identifiers in pixels. Check screenshots against evidence/claims and no misleading metrics.
 - If target is exceeded, return to storyboard/cuts: shorten dead time, group related scenes, or cut lower-value blocks while preserving benefits. Do not use artificial idle padding to hit minimum.
 - Present measured duration and SRT offsets, master preview and any limitations; obtain owner approval before PPTX delivery.
+
+## Reference render profile (owner-approved)
+
+The ModelRadar pitch v3 (13 blocks, 6:50 silent, 6:19 narrated) is the reference quality. Reuse these settings unless the brief says otherwise:
+
+- Timing plan: 65 ms per character of speech, minimum 1.8 s per cue, 300 ms fades at block edges, short holds only after a number or chart. Run `timing.py plan` and the audit with `--out <plan dir>`.
+- Slides and data scenes: local HTML/CSS/JS rendered frame by frame with Playwright (Chromium, 1280×720), real screenshots framed with slow camera moves. Check that pans never show past image edges and that titles do not wrap.
+- App captures: real local UI in the light theme (for Prefect, set `localStorage["color-scheme"] = '"light"'` with an init script; the `color_scheme` browser option alone is not enough). Back up and restore any data the demo run changes, and verify hashes.
+- Encode: libx264, CRF 18, yuv420p (TV range), 30 fps, no audio, `+faststart`; one MP4 per block plus the concatenated master; external SRT with 2 lines max.
+- Narration: see the default voice profile and pronunciation pass in [local-narration.md](local-narration.md).
+
